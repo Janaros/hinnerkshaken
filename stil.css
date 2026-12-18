@@ -1,0 +1,10 @@
+body { margin: 0; background: #e9dfc7; color: #2b2721; font: 17px/1.55 Georgia, "Times New Roman", serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
+h1 { font-size: 1.7rem; margin: 0 0 .25rem; }
+h2 { font-size: 1.15rem; margin: 2rem 0 .4rem; border-bottom: 2px solid #a8977a; padding-bottom: .2rem; }
+.stand { color: #5e5444; margin: 0 0 2rem; }
+.kurz { background: #f3ebd7; border-left: 4px solid #1f4e6b; padding: .8rem 1rem; }
+a { color: #1f4e6b; }
+address { font-style: normal; }
+footer { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem 2.5rem; font-size: .9rem; color: #5e5444; }
+footer a { margin-right: 1.2rem; }
